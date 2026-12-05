@@ -1,5 +1,5 @@
 import React from 'react';
-import { exportToPDF } from '../utils/pdfExport'
+import { exportToPDF } from '../Utils/PdfExport'
 
 // Khadi talwar (flip = daayein taraf ke liye ulti jhuki hui)
 function Sword({ flip }) {

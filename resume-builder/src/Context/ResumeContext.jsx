@@ -4,7 +4,7 @@ import {
   emptyExperience,
   emptyEducation,
   emptyProject,
-} from "../data/initialData";
+} from "../data/InitialData";
 
 const ResumeContext = createContext();
 
