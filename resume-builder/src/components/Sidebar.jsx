@@ -1,12 +1,12 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { useResume } from '../context/ResumeContext';
+import { ResumeContext,  useResume, ResumeProvider} from '../Context/ResumeContext'
 
 export default function Sidebar() {
   const { resumeData, updatePersonal, addSkill, removeSkill, addItem, updateItem, removeItem } = useResume();
   const [activeTab, setActiveTab] = useState('personal');
   const [skillInput, setSkillInput] = useState('');
 
-  const [photoError, setPhotoError] = useState('');
+  const [photoError, setPhotoError] = useState(''); 
   const scrollRef = useRef(null);
 
   const [clearing, setClearing] = useState(false);
